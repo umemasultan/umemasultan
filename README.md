@@ -1,6 +1,6 @@
  <!-- Banner Image -->
 <div align="center">
-  <img src="YOUR_IMAGE_URL" width="100%" alt="UmemaStack Background Banner" />
+  <img src="bg imagee.jpeg" width="100%" alt="UmemaStack Background Banner" />
 </div>
 <h1 align="center">Hi 👋, I'm Umema Sultan</h1>
 
