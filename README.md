@@ -4,7 +4,7 @@
 <h1 align="center">Hi 👋, I'm Umema Sultan</h1>
 
 <h3 align="center">
-AI Automation Engineer | Agentic AI Developer | Full-Stack Developer
+AI Automation Engineer | Full-Stack Developer
 </h3>
 
 <p align="center">
