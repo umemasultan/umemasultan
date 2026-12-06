@@ -1,6 +1,7 @@
  <!-- Banner Image -->
-<img src="Add a heading.png" alt="UmemaStack Banner" width="100%" style="border-radius: 10px;" />
-
+<div align="center">
+  <img src="YOUR_IMAGE_URL" width="100%" alt="UmemaStack Background Banner" />
+</div>
 <h1 align="center">Hi 👋, I'm Umema Sultan</h1>
 
 <h3 align="center">
